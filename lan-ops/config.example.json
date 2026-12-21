@@ -1,0 +1,10 @@
+{
+  "snmp_community": "public",
+  "snmp_enabled": true,
+  "discover_interval_seconds": 1800,
+  "inventory_stale_seconds": 1800,
+  "ping_timeout_ms": 800,
+  "port_timeout_seconds": 0.4,
+  "max_workers": 64,
+  "allow_nmap": true
+}

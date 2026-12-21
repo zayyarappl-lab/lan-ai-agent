@@ -1,0 +1,11 @@
+.DS_Store
+*.env
+.env
+secrets.json
+runtime/
+__pycache__/
+*.pyc
+.lan-ops/
+*.log
+.idea/
+.vscode/
